@@ -1,0 +1,11 @@
+product_id,product_name,category,price_tier,units_sold,total_revenue
+PROD0076,Tablet,Electronics,Luxury,114,4735131.57
+PROD0002,Laptop,Electronics,Luxury,129,4584119.05
+PROD0007,Power Bank,Electronics,Luxury,99,3918653.07
+PROD0006,Bluetooth Speaker,Electronics,Luxury,111,3841697.45
+PROD0045,Tablet,Electronics,Luxury,90,3805720.85
+PROD0089,Headphones,Electronics,Luxury,130,3420044.5
+PROD0093,Power Bank,Electronics,Luxury,86,3354951.32
+PROD0005,Tablet,Electronics,Luxury,78,3144498.31
+PROD0086,Headphones,Electronics,Luxury,110,2954077.07
+PROD0060,Bluetooth Speaker,Electronics,Luxury,72,2506788.21

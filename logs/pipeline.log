@@ -1,0 +1,817 @@
+2026-04-17 22:31:22,759 | INFO     | ============================================================
+2026-04-17 22:31:22,759 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:31:22,759 | INFO     | ============================================================
+2026-04-17 22:31:22,852 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:34:57,974 | INFO     | ============================================================
+2026-04-17 22:34:57,974 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:34:57,974 | INFO     | ============================================================
+2026-04-17 22:34:57,976 | INFO     | Loading -> customers.csv
+2026-04-17 22:34:57,993 | INFO     | Loading -> products.csv
+2026-04-17 22:34:58,015 | INFO     | Loading -> orders.csv
+2026-04-17 22:34:58,043 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:36:16,130 | INFO     | ============================================================
+2026-04-17 22:36:16,132 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:36:16,132 | INFO     | ============================================================
+2026-04-17 22:36:16,132 | INFO     | Loading -> customers.csv
+2026-04-17 22:36:16,134 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:36:16,134 | INFO     | Loading -> products.csv
+2026-04-17 22:36:16,144 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:36:16,144 | INFO     | Loading -> orders.csv
+2026-04-17 22:36:16,169 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:36:16,169 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:36:32,590 | INFO     | ============================================================
+2026-04-17 22:36:32,590 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:36:32,590 | INFO     | ============================================================
+2026-04-17 22:36:32,590 | INFO     | Loading -> customers.csv
+2026-04-17 22:36:32,607 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:36:32,607 | INFO     | Loading -> products.csv
+2026-04-17 22:36:32,607 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:36:32,607 | INFO     | Loading -> orders.csv
+2026-04-17 22:36:32,635 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:36:32,635 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:38:00,527 | INFO     | ============================================================
+2026-04-17 22:38:00,527 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:38:00,527 | INFO     | ============================================================
+2026-04-17 22:38:00,527 | INFO     | Loading -> customers.csv
+2026-04-17 22:38:00,556 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:38:00,556 | INFO     | Loading -> products.csv
+2026-04-17 22:38:00,567 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:38:00,571 | INFO     | Loading -> orders.csv
+2026-04-17 22:38:00,606 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:38:00,606 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:38:00,606 | INFO     | ============================================================
+2026-04-17 22:38:00,606 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:38:00,606 | INFO     | ============================================================
+2026-04-17 22:38:00,606 | INFO     |   Cleaning: customers ...
+2026-04-17 22:38:00,646 | INFO     |   Cleaning: products ...
+2026-04-17 22:38:00,658 | INFO     |   Cleaning: orders ...
+2026-04-17 22:38:00,777 | INFO     | Cleaning stage complete.
+2026-04-17 22:41:06,087 | INFO     | ============================================================
+2026-04-17 22:41:06,087 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:41:06,087 | INFO     | ============================================================
+2026-04-17 22:41:06,087 | INFO     | Loading -> customers.csv
+2026-04-17 22:41:06,087 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:41:06,087 | INFO     | Loading -> products.csv
+2026-04-17 22:41:06,102 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:41:06,105 | INFO     | Loading -> orders.csv
+2026-04-17 22:41:06,126 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:41:06,126 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:41:06,126 | INFO     | ============================================================
+2026-04-17 22:41:06,126 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:41:06,126 | INFO     | ============================================================
+2026-04-17 22:41:06,126 | INFO     |   Cleaning: customers ...
+2026-04-17 22:41:06,135 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:41:06,135 | INFO     |   Cleaning: products ...
+2026-04-17 22:41:06,142 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:41:06,144 | INFO     |   Cleaning: orders ...
+2026-04-17 22:41:06,150 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:41:06,171 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:41:06,182 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:41:06,234 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:41:06,234 | INFO     | Cleaning stage complete.
+2026-04-17 22:41:23,826 | INFO     | ============================================================
+2026-04-17 22:41:23,826 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:41:23,826 | INFO     | ============================================================
+2026-04-17 22:41:23,826 | INFO     | Loading -> customers.csv
+2026-04-17 22:41:23,835 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:41:23,835 | INFO     | Loading -> products.csv
+2026-04-17 22:41:23,841 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:41:23,841 | INFO     | Loading -> orders.csv
+2026-04-17 22:41:23,863 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:41:23,865 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:41:23,865 | INFO     | ============================================================
+2026-04-17 22:41:23,865 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:41:23,865 | INFO     | ============================================================
+2026-04-17 22:41:23,865 | INFO     |   Cleaning: customers ...
+2026-04-17 22:41:23,879 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:41:23,883 | INFO     |   Cleaning: products ...
+2026-04-17 22:41:23,891 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:41:23,891 | INFO     |   Cleaning: orders ...
+2026-04-17 22:41:23,907 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:41:23,935 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:41:23,943 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:41:23,993 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:41:23,993 | INFO     | Cleaning stage complete.
+2026-04-17 22:43:46,001 | INFO     | ============================================================
+2026-04-17 22:43:46,001 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:43:46,001 | INFO     | ============================================================
+2026-04-17 22:43:46,001 | INFO     | Loading -> customers.csv
+2026-04-17 22:43:46,007 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:43:46,007 | INFO     | Loading -> products.csv
+2026-04-17 22:43:46,018 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:43:46,020 | INFO     | Loading -> orders.csv
+2026-04-17 22:43:46,039 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:43:46,039 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:43:46,039 | INFO     | ============================================================
+2026-04-17 22:43:46,039 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:43:46,039 | INFO     | ============================================================
+2026-04-17 22:43:46,039 | INFO     |   Cleaning: customers ...
+2026-04-17 22:43:46,055 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:43:46,055 | INFO     |   Cleaning: products ...
+2026-04-17 22:43:46,059 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:43:46,059 | INFO     |   Cleaning: orders ...
+2026-04-17 22:43:46,080 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:43:46,100 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:43:46,110 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:43:46,158 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:43:46,158 | INFO     | Cleaning stage complete.
+2026-04-17 22:43:46,158 | INFO     | ============================================================
+2026-04-17 22:43:46,158 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:43:46,158 | INFO     | ============================================================
+2026-04-17 22:43:46,158 | INFO     |   Building dim_customers ...
+2026-04-17 22:43:46,175 | INFO     |   Building dim_products ...
+2026-04-17 22:43:46,185 | INFO     |   Building fact_orders ...
+2026-04-17 22:43:46,228 | INFO     |   Computing aggregates ...
+2026-04-17 22:43:46,324 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:43:47,035 | INFO     | Transformation stage complete.
+2026-04-17 22:45:07,254 | INFO     | ============================================================
+2026-04-17 22:45:07,254 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:45:07,254 | INFO     | ============================================================
+2026-04-17 22:45:07,254 | INFO     | Loading -> customers.csv
+2026-04-17 22:45:07,272 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:45:07,273 | INFO     | Loading -> products.csv
+2026-04-17 22:45:07,276 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:45:07,276 | INFO     | Loading -> orders.csv
+2026-04-17 22:45:07,296 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:45:07,297 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:45:07,297 | INFO     | ============================================================
+2026-04-17 22:45:07,297 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:45:07,298 | INFO     | ============================================================
+2026-04-17 22:45:07,298 | INFO     |   Cleaning: customers ...
+2026-04-17 22:45:07,298 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:45:07,298 | INFO     |   Cleaning: products ...
+2026-04-17 22:45:07,298 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:45:07,298 | INFO     |   Cleaning: orders ...
+2026-04-17 22:45:07,320 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:45:07,337 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:45:07,348 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:45:07,389 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:45:07,389 | INFO     | Cleaning stage complete.
+2026-04-17 22:45:07,389 | INFO     | ============================================================
+2026-04-17 22:45:07,389 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:45:07,389 | INFO     | ============================================================
+2026-04-17 22:45:07,389 | INFO     |   Building dim_customers ...
+2026-04-17 22:45:07,396 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:45:07,396 | INFO     |   Building dim_products ...
+2026-04-17 22:45:07,400 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:45:07,401 | INFO     |   Building fact_orders ...
+2026-04-17 22:45:07,426 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:45:07,428 | INFO     |   Computing aggregates ...
+2026-04-17 22:45:07,495 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:45:07,512 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:45:07,518 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:45:07,577 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:45:07,577 | INFO     | Transformation stage complete.
+2026-04-17 22:48:33,342 | INFO     | ============================================================
+2026-04-17 22:48:33,342 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:48:33,342 | INFO     | ============================================================
+2026-04-17 22:48:33,342 | INFO     | Loading -> customers.csv
+2026-04-17 22:48:33,361 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:48:33,362 | INFO     | Loading -> products.csv
+2026-04-17 22:48:33,364 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:48:33,364 | INFO     | Loading -> orders.csv
+2026-04-17 22:48:33,382 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:48:33,382 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:48:33,382 | INFO     | ============================================================
+2026-04-17 22:48:33,382 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:48:33,382 | INFO     | ============================================================
+2026-04-17 22:48:33,382 | INFO     |   Cleaning: customers ...
+2026-04-17 22:48:33,386 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:48:33,386 | INFO     |   Cleaning: products ...
+2026-04-17 22:48:33,391 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:48:33,392 | INFO     |   Cleaning: orders ...
+2026-04-17 22:48:33,398 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:48:33,417 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:48:33,429 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:48:33,467 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:48:33,467 | INFO     | Cleaning stage complete.
+2026-04-17 22:48:33,467 | INFO     | ============================================================
+2026-04-17 22:48:33,467 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:48:33,467 | INFO     | ============================================================
+2026-04-17 22:48:33,472 | INFO     |   Building dim_customers ...
+2026-04-17 22:48:33,475 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:48:33,475 | INFO     |   Building dim_products ...
+2026-04-17 22:48:33,478 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:48:33,479 | INFO     |   Building fact_orders ...
+2026-04-17 22:48:33,507 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:48:33,508 | INFO     |   Computing aggregates ...
+2026-04-17 22:48:33,588 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:48:33,602 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:48:33,614 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:48:33,673 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:48:33,673 | INFO     | Transformation stage complete.
+2026-04-17 22:48:33,675 | INFO     | ============================================================
+2026-04-17 22:48:33,675 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:48:33,675 | INFO     | ============================================================
+2026-04-17 22:48:33,680 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:48:33,763 | INFO     |   Schema created (or already exists)
+2026-04-17 22:48:33,843 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:48:33,932 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:48:34,044 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:48:34,044 | INFO     |   Running analytical queries ...
+2026-04-17 22:48:34,052 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:48:34,064 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:48:34,084 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:48:34,100 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:48:34,117 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:48:34,132 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:48:34,144 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:48:34,152 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:48:34,162 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:48:34,184 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:48:34,189 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:48:34,189 | INFO     | Loading stage complete.
+2026-04-17 22:53:02 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 22:53:02 | INFO     |   Started : 2026-04-17 22:53:01
+2026-04-17 22:53:03 | INFO     | ============================================================
+2026-04-17 22:53:03 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:53:03 | INFO     | ============================================================
+2026-04-17 22:53:03 | INFO     | Loading -> customers.csv
+2026-04-17 22:53:03 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:53:03 | INFO     | Loading -> products.csv
+2026-04-17 22:53:03 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:53:03 | INFO     | Loading -> orders.csv
+2026-04-17 22:53:03 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:53:03 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:53:03 | INFO     | ============================================================
+2026-04-17 22:53:03 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:53:03 | INFO     | ============================================================
+2026-04-17 22:53:03 | INFO     |   Cleaning: customers ...
+2026-04-17 22:53:03 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:53:03 | INFO     |   Cleaning: products ...
+2026-04-17 22:53:03 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:53:03 | INFO     |   Cleaning: orders ...
+2026-04-17 22:53:03 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:53:04 | INFO     | Cleaning stage complete.
+2026-04-17 22:53:04 | INFO     | ============================================================
+2026-04-17 22:53:04 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:53:04 | INFO     | ============================================================
+2026-04-17 22:53:04 | INFO     |   Building dim_customers ...
+2026-04-17 22:53:04 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:53:04 | INFO     |   Building dim_products ...
+2026-04-17 22:53:04 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:53:04 | INFO     |   Building fact_orders ...
+2026-04-17 22:53:04 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:53:04 | INFO     |   Computing aggregates ...
+2026-04-17 22:53:04 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:53:04 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:53:04 | INFO     | Transformation stage complete.
+2026-04-17 22:53:04 | INFO     | ============================================================
+2026-04-17 22:53:04 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:53:04 | INFO     | ============================================================
+2026-04-17 22:53:04 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:53:04 | INFO     |   Schema created (or already exists)
+2026-04-17 22:53:04 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:53:04 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:53:04 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:53:04 | INFO     |   Running analytical queries ...
+2026-04-17 22:53:04 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:53:04 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:53:04 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:53:04 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:53:04 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:53:04 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:53:04 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:53:04 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:53:04 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:53:04 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:53:04 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:53:04 | INFO     | Loading stage complete.
+2026-04-17 22:53:04 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 22:53:04 | INFO     |   Total time        : 2.7s
+2026-04-17 22:53:04 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 22:54:39 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 22:54:39 | INFO     |   Started : 2026-04-17 22:54:39
+2026-04-17 22:54:41 | INFO     | 
+============================================================
+2026-04-17 22:54:41 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | Loading -> customers.csv
+2026-04-17 22:54:41 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:54:41 | INFO     | Loading -> products.csv
+2026-04-17 22:54:41 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:54:41 | INFO     | Loading -> orders.csv
+2026-04-17 22:54:41 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:54:41 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:54:41 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.03s
+2026-04-17 22:54:41 | INFO     | 
+============================================================
+2026-04-17 22:54:41 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     |   Cleaning: customers ...
+2026-04-17 22:54:41 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:54:41 | INFO     |   Cleaning: products ...
+2026-04-17 22:54:41 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:54:41 | INFO     |   Cleaning: orders ...
+2026-04-17 22:54:41 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:54:41 | INFO     | Cleaning stage complete.
+2026-04-17 22:54:41 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.09s
+2026-04-17 22:54:41 | INFO     | 
+============================================================
+2026-04-17 22:54:41 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     |   Building dim_customers ...
+2026-04-17 22:54:41 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:54:41 | INFO     |   Building dim_products ...
+2026-04-17 22:54:41 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:54:41 | INFO     |   Building fact_orders ...
+2026-04-17 22:54:41 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:54:41 | INFO     |   Computing aggregates ...
+2026-04-17 22:54:41 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:54:41 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:54:41 | INFO     | Transformation stage complete.
+2026-04-17 22:54:41 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.19s
+2026-04-17 22:54:41 | INFO     | 
+============================================================
+2026-04-17 22:54:41 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:54:41 | INFO     | ============================================================
+2026-04-17 22:54:41 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:54:41 | INFO     |   Schema created (or already exists)
+2026-04-17 22:54:42 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:54:42 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:54:42 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:54:42 | INFO     |   Running analytical queries ...
+2026-04-17 22:54:42 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:54:42 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:54:42 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:54:42 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:54:42 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:54:42 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:54:42 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:54:42 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:54:42 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:54:42 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:54:42 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:54:42 | INFO     | Loading stage complete.
+2026-04-17 22:54:42 | INFO     | [OK] STAGE 4 — LOADING completed in 0.39s
+2026-04-17 22:54:42 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 22:54:42 | INFO     |   Total time        : 2.5s
+2026-04-17 22:54:42 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 22:56:57 | INFO     | 
+============================================================
+2026-04-17 22:56:57 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 22:56:57 | INFO     |   Started : 2026-04-17 22:56:57
+2026-04-17 22:56:59 | INFO     | 
+============================================================
+2026-04-17 22:56:59 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | Loading -> customers.csv
+2026-04-17 22:56:59 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:56:59 | INFO     | Loading -> products.csv
+2026-04-17 22:56:59 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:56:59 | INFO     | Loading -> orders.csv
+2026-04-17 22:56:59 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:56:59 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:56:59 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.03s
+2026-04-17 22:56:59 | INFO     | 
+============================================================
+2026-04-17 22:56:59 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     |   Cleaning: customers ...
+2026-04-17 22:56:59 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:56:59 | INFO     |   Cleaning: products ...
+2026-04-17 22:56:59 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:56:59 | INFO     |   Cleaning: orders ...
+2026-04-17 22:56:59 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:56:59 | INFO     | Cleaning stage complete.
+2026-04-17 22:56:59 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.09s
+2026-04-17 22:56:59 | INFO     | 
+============================================================
+2026-04-17 22:56:59 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     |   Building dim_customers ...
+2026-04-17 22:56:59 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:56:59 | INFO     |   Building dim_products ...
+2026-04-17 22:56:59 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:56:59 | INFO     |   Building fact_orders ...
+2026-04-17 22:56:59 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:56:59 | INFO     |   Computing aggregates ...
+2026-04-17 22:56:59 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:56:59 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:56:59 | INFO     | Transformation stage complete.
+2026-04-17 22:56:59 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.19s
+2026-04-17 22:56:59 | INFO     | 
+============================================================
+2026-04-17 22:56:59 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:56:59 | INFO     | ============================================================
+2026-04-17 22:56:59 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:56:59 | INFO     |   Schema created (or already exists)
+2026-04-17 22:56:59 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:56:59 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:56:59 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:56:59 | INFO     |   Running analytical queries ...
+2026-04-17 22:56:59 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:57:00 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:57:00 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:57:00 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:57:00 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:57:00 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:57:00 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:57:00 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:57:00 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:57:00 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:57:00 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:57:00 | INFO     | Loading stage complete.
+2026-04-17 22:57:00 | INFO     | [OK] STAGE 4 — LOADING completed in 0.41s
+2026-04-17 22:57:00 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 22:57:00 | INFO     |   Total time        : 2.6s
+2026-04-17 22:57:00 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 22:57:40 | INFO     | 
+============================================================
+2026-04-17 22:57:40 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 22:57:40 | INFO     |   Started : 2026-04-17 22:57:40
+2026-04-17 22:57:42 | INFO     | 
+============================================================
+2026-04-17 22:57:42 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | Loading -> customers.csv
+2026-04-17 22:57:42 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:57:42 | INFO     | Loading -> products.csv
+2026-04-17 22:57:42 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:57:42 | INFO     | Loading -> orders.csv
+2026-04-17 22:57:42 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:57:42 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:57:42 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.03s
+2026-04-17 22:57:42 | INFO     | 
+============================================================
+2026-04-17 22:57:42 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     |   Cleaning: customers ...
+2026-04-17 22:57:42 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:57:42 | INFO     |   Cleaning: products ...
+2026-04-17 22:57:42 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:57:42 | INFO     |   Cleaning: orders ...
+2026-04-17 22:57:42 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:57:42 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:57:42 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:57:42 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:57:42 | INFO     | Cleaning stage complete.
+2026-04-17 22:57:42 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.08s
+2026-04-17 22:57:42 | INFO     | 
+============================================================
+2026-04-17 22:57:42 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:57:42 | INFO     | ============================================================
+2026-04-17 22:57:42 | INFO     |   Building dim_customers ...
+2026-04-17 22:57:42 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:57:42 | INFO     |   Building dim_products ...
+2026-04-17 22:57:42 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:57:42 | INFO     |   Building fact_orders ...
+2026-04-17 22:57:42 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:57:42 | INFO     |   Computing aggregates ...
+2026-04-17 22:57:42 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:57:42 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:57:42 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:57:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:57:43 | INFO     | Transformation stage complete.
+2026-04-17 22:57:43 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.19s
+2026-04-17 22:57:43 | INFO     | 
+============================================================
+2026-04-17 22:57:43 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 22:57:43 | INFO     | ============================================================
+2026-04-17 22:57:43 | INFO     | ============================================================
+2026-04-17 22:57:43 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:57:43 | INFO     | ============================================================
+2026-04-17 22:57:43 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:57:43 | INFO     |   Schema created (or already exists)
+2026-04-17 22:57:43 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:57:43 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:57:43 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:57:43 | INFO     |   Running analytical queries ...
+2026-04-17 22:57:43 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:57:43 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:57:43 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:57:43 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:57:43 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:57:43 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:57:43 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:57:43 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:57:43 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:57:43 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:57:43 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:57:43 | INFO     | Loading stage complete.
+2026-04-17 22:57:43 | INFO     | [OK] STAGE 4 — LOADING completed in 0.38s
+2026-04-17 22:57:43 | INFO     | 
+============================================================
+2026-04-17 22:57:43 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 22:57:43 | INFO     |   Total time        : 2.5s
+2026-04-17 22:57:43 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 22:59:07 | INFO     | 
+============================================================
+2026-04-17 22:59:07 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 22:59:07 | INFO     |   Started : 2026-04-17 22:59:07
+2026-04-17 22:59:09 | INFO     | 
+============================================================
+2026-04-17 22:59:09 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | Loading -> customers.csv
+2026-04-17 22:59:09 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 22:59:09 | INFO     | Loading -> products.csv
+2026-04-17 22:59:09 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 22:59:09 | INFO     | Loading -> orders.csv
+2026-04-17 22:59:09 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 22:59:09 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 22:59:09 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.05s
+2026-04-17 22:59:09 | INFO     | 
+============================================================
+2026-04-17 22:59:09 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     |   Cleaning: customers ...
+2026-04-17 22:59:09 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 22:59:09 | INFO     |   Cleaning: products ...
+2026-04-17 22:59:09 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 22:59:09 | INFO     |   Cleaning: orders ...
+2026-04-17 22:59:09 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 22:59:09 | INFO     | Cleaning stage complete.
+2026-04-17 22:59:09 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.09s
+2026-04-17 22:59:09 | INFO     | 
+============================================================
+2026-04-17 22:59:09 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     |   Building dim_customers ...
+2026-04-17 22:59:09 | INFO     |     dim_customers -> 500 rows
+2026-04-17 22:59:09 | INFO     |   Building dim_products ...
+2026-04-17 22:59:09 | INFO     |     dim_products  -> 100 rows
+2026-04-17 22:59:09 | INFO     |   Building fact_orders ...
+2026-04-17 22:59:09 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 22:59:09 | INFO     |   Computing aggregates ...
+2026-04-17 22:59:09 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 22:59:09 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 22:59:09 | INFO     | Transformation stage complete.
+2026-04-17 22:59:09 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.20s
+2026-04-17 22:59:09 | INFO     | 
+============================================================
+2026-04-17 22:59:09 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 22:59:09 | INFO     | ============================================================
+2026-04-17 22:59:09 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:59:09 | INFO     |   Schema created (or already exists)
+2026-04-17 22:59:09 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 22:59:09 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 22:59:09 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 22:59:09 | INFO     |   Running analytical queries ...
+2026-04-17 22:59:09 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 22:59:09 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 22:59:09 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 22:59:09 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 22:59:09 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 22:59:09 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 22:59:09 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 22:59:09 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 22:59:09 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 22:59:09 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 22:59:09 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 22:59:09 | INFO     | Loading stage complete.
+2026-04-17 22:59:09 | INFO     | [OK] STAGE 4 — LOADING completed in 0.38s
+2026-04-17 22:59:09 | INFO     | 
+============================================================
+2026-04-17 22:59:09 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 22:59:09 | INFO     |   Total time        : 2.5s
+2026-04-17 22:59:09 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 22:59:09 | INFO     | ============================================================
+
+2026-04-17 23:00:29 | INFO     | 
+============================================================
+2026-04-17 23:00:29 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 23:00:29 | INFO     |   Started : 2026-04-17 23:00:29
+2026-04-17 23:00:29 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | 
+============================================================
+2026-04-17 23:00:31 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | Loading -> customers.csv
+2026-04-17 23:00:31 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 23:00:31 | INFO     | Loading -> products.csv
+2026-04-17 23:00:31 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 23:00:31 | INFO     | Loading -> orders.csv
+2026-04-17 23:00:31 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 23:00:31 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 23:00:31 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.04s
+2026-04-17 23:00:31 | INFO     | 
+============================================================
+2026-04-17 23:00:31 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     |   Cleaning: customers ...
+2026-04-17 23:00:31 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 23:00:31 | INFO     |   Cleaning: products ...
+2026-04-17 23:00:31 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 23:00:31 | INFO     |   Cleaning: orders ...
+2026-04-17 23:00:31 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 23:00:31 | INFO     | Cleaning stage complete.
+2026-04-17 23:00:31 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.09s
+2026-04-17 23:00:31 | INFO     | 
+============================================================
+2026-04-17 23:00:31 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     |   Building dim_customers ...
+2026-04-17 23:00:31 | INFO     |     dim_customers -> 500 rows
+2026-04-17 23:00:31 | INFO     |   Building dim_products ...
+2026-04-17 23:00:31 | INFO     |     dim_products  -> 100 rows
+2026-04-17 23:00:31 | INFO     |   Building fact_orders ...
+2026-04-17 23:00:31 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 23:00:31 | INFO     |   Computing aggregates ...
+2026-04-17 23:00:31 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 23:00:31 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 23:00:31 | INFO     | Transformation stage complete.
+2026-04-17 23:00:31 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.23s
+2026-04-17 23:00:31 | INFO     | 
+============================================================
+2026-04-17 23:00:31 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 23:00:31 | INFO     | ============================================================
+2026-04-17 23:00:31 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 23:00:31 | INFO     |   Schema created (or already exists)
+2026-04-17 23:00:31 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 23:00:31 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 23:00:31 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 23:00:31 | INFO     |   Running analytical queries ...
+2026-04-17 23:00:31 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 23:00:31 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 23:00:31 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 23:00:31 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 23:00:31 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 23:00:31 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 23:00:31 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 23:00:31 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 23:00:31 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 23:00:31 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 23:00:31 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 23:00:31 | INFO     | Loading stage complete.
+2026-04-17 23:00:31 | INFO     | [OK] STAGE 4 — LOADING completed in 0.40s
+2026-04-17 23:00:31 | INFO     | 
+============================================================
+2026-04-17 23:00:31 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 23:00:31 | INFO     |   Total time        : 2.6s
+2026-04-17 23:00:31 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 23:00:31 | INFO     | ============================================================
+
+2026-04-17 23:00:41 | INFO     | 
+============================================================
+2026-04-17 23:00:41 | INFO     |   E-COMMERCE DATA ENGINEERING PIPELINE
+2026-04-17 23:00:41 | INFO     |   Started : 2026-04-17 23:00:41
+2026-04-17 23:00:41 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | 
+============================================================
+2026-04-17 23:00:43 | INFO     | >> STAGE 1 — INGESTION
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | STAGE 1 — DATA INGESTION
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | Loading -> customers.csv
+2026-04-17 23:00:43 | INFO     | [OK] customers    | rows=  500 | cols=9 | nulls=7
+2026-04-17 23:00:43 | INFO     | Loading -> products.csv
+2026-04-17 23:00:43 | INFO     | [OK] products     | rows=  100 | cols=8 | nulls=3
+2026-04-17 23:00:43 | INFO     | Loading -> orders.csv
+2026-04-17 23:00:43 | INFO     | [OK] orders       | rows=5,000 | cols=14 | nulls=180
+2026-04-17 23:00:43 | INFO     | Ingestion complete | total rows loaded = 5,600
+2026-04-17 23:00:43 | INFO     | [OK] STAGE 1 — INGESTION completed in 0.03s
+2026-04-17 23:00:43 | INFO     | 
+============================================================
+2026-04-17 23:00:43 | INFO     | >> STAGE 2 — CLEANING
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | STAGE 2 — DATA CLEANING
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     |   Cleaning: customers ...
+2026-04-17 23:00:43 | INFO     |     customers : 500 -> 500 rows (removed 0)
+2026-04-17 23:00:43 | INFO     |   Cleaning: products ...
+2026-04-17 23:00:43 | INFO     |     products  : 100 -> 100 rows (removed 0)
+2026-04-17 23:00:43 | INFO     |   Cleaning: orders ...
+2026-04-17 23:00:43 | INFO     |     orders    : 5000 -> 5000 rows (removed 0) | outlier_flagged=806
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\customers_clean.csv
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\products_clean.csv
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\orders_clean.csv
+2026-04-17 23:00:43 | INFO     | Cleaning stage complete.
+2026-04-17 23:00:43 | INFO     | [OK] STAGE 2 — CLEANING completed in 0.08s
+2026-04-17 23:00:43 | INFO     | 
+============================================================
+2026-04-17 23:00:43 | INFO     | >> STAGE 3 — TRANSFORMATION
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | STAGE 3 — DATA TRANSFORMATION
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     |   Building dim_customers ...
+2026-04-17 23:00:43 | INFO     |     dim_customers -> 500 rows
+2026-04-17 23:00:43 | INFO     |   Building dim_products ...
+2026-04-17 23:00:43 | INFO     |     dim_products  -> 100 rows
+2026-04-17 23:00:43 | INFO     |   Building fact_orders ...
+2026-04-17 23:00:43 | INFO     |     fact_orders   -> 5,000 rows
+2026-04-17 23:00:43 | INFO     |   Computing aggregates ...
+2026-04-17 23:00:43 | INFO     |     6 aggregates saved to c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_customers.csv
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\dim_products.csv
+2026-04-17 23:00:43 | INFO     |   Saved -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\processed\fact_orders.csv
+2026-04-17 23:00:43 | INFO     | Transformation stage complete.
+2026-04-17 23:00:43 | INFO     | [OK] STAGE 3 — TRANSFORMATION completed in 0.18s
+2026-04-17 23:00:43 | INFO     | 
+============================================================
+2026-04-17 23:00:43 | INFO     | >> STAGE 4 — LOADING
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     | STAGE 4 — DATA LOADING
+2026-04-17 23:00:43 | INFO     | ============================================================
+2026-04-17 23:00:43 | INFO     |   Connected to SQLite -> c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 23:00:43 | INFO     |   Schema created (or already exists)
+2026-04-17 23:00:43 | INFO     |   Loaded  dim_customers        ->    500 rows
+2026-04-17 23:00:43 | INFO     |   Loaded  dim_products         ->    100 rows
+2026-04-17 23:00:43 | INFO     |   Loaded  fact_orders          ->  5,000 rows
+2026-04-17 23:00:43 | INFO     |   Running analytical queries ...
+2026-04-17 23:00:43 | INFO     |     [OK] overall_kpis                   -> 1 rows
+2026-04-17 23:00:43 | INFO     |     [OK] monthly_revenue                -> 30 rows
+2026-04-17 23:00:43 | INFO     |     [OK] top_10_customers               -> 10 rows
+2026-04-17 23:00:43 | INFO     |     [OK] top_products_revenue           -> 10 rows
+2026-04-17 23:00:43 | INFO     |     [OK] revenue_by_category            -> 5 rows
+2026-04-17 23:00:43 | INFO     |     [OK] revenue_by_segment             -> 3 rows
+2026-04-17 23:00:43 | INFO     |     [OK] order_status                   -> 5 rows
+2026-04-17 23:00:43 | INFO     |     [OK] payment_methods                -> 5 rows
+2026-04-17 23:00:43 | INFO     |     [OK] quarterly_growth               -> 10 rows
+2026-04-17 23:00:43 | INFO     |     [OK] revenue_by_city                -> 10 rows
+2026-04-17 23:00:43 | INFO     |   Database path : c:\Users\KIIT0001\Desktop\ecommerce_pipeline\data\database\ecommerce.db
+2026-04-17 23:00:43 | INFO     | Loading stage complete.
+2026-04-17 23:00:43 | INFO     | [OK] STAGE 4 — LOADING completed in 0.39s
+2026-04-17 23:00:43 | INFO     | 
+============================================================
+2026-04-17 23:00:43 | INFO     |   PIPELINE COMPLETE  |  stages run: 4/4
+2026-04-17 23:00:43 | INFO     |   Total time        : 2.5s
+2026-04-17 23:00:43 | INFO     |   Log file          : logs/pipeline.log
+2026-04-17 23:00:43 | INFO     | ============================================================
+

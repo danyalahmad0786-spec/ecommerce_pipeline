@@ -1,0 +1,11 @@
+customer_id,name,city,segment,order_count,total_spent,avg_order_value
+CUST0108,Aditya Sharma,Hyderabad,Regular,9,665429.91,73936.66
+CUST0330,Pooja Kumar,Delhi,Regular,9,655111.69,72790.19
+CUST0338,Raj Patel,Hyderabad,Regular,10,652795.34,65279.53
+CUST0351,Priya Gupta,Pune,Regular,7,587310.83,83901.55
+CUST0298,Priya Nair,Chennai,Premium,10,567515.4,56751.54
+CUST0441,Ananya Yadav,Ahmedabad,Premium,6,508541.54,84756.92
+CUST0444,Vivaan Singh,Pune,Vip,15,507413.33,33827.56
+CUST0038,Arjun Kumar,Kolkata,Regular,7,502221.04,71745.86
+CUST0256,Pooja Reddy,Jaipur,Premium,9,487383.04,54153.67
+CUST0217,Ananya Singh,Ahmedabad,Regular,7,466078.95,66582.71

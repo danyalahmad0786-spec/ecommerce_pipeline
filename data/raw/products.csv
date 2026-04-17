@@ -1,0 +1,101 @@
+product_id,product_name,category,sub_category,cost_price,sell_price,stock,brand
+PROD0001,Smartphone,Electronics,Smartphone,17049.67,24426.42,382,BrandE
+PROD0002,Laptop,Electronics,Laptop,19249.28,36773.42,78,BrandD
+PROD0003,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0004,Smart Watch,Electronics,Smart Watch,1560.92,2153.22,77,BrandA
+PROD0005,Tablet,Electronics,Tablet,33227.33,44364.73,197,BrandA
+PROD0006,Bluetooth Speaker,Electronics,Bluetooth Speaker,21322.6,36509.77,404,BrandA
+PROD0007,Power Bank,Electronics,Power Bank,33462.17,41438.49,65,BrandA
+PROD0008,Webcam,Electronics,Webcam,3176.54,4106.1,237,BrandE
+PROD0009,T-Shirt,Clothing,T-Shirt,996.12,1754.66,115,BrandA
+PROD0010,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0011,Kurta,Clothing,Kurta,2178.25,2852.92,435,BrandE
+PROD0012,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0013,Jacket,Clothing,Jacket,814.93,1108.14,144,BrandB
+PROD0014,Sneakers,Clothing,Sneakers,1348.47,2060.2,92,BrandD
+PROD0015,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0016,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0017,Air Fryer,Home & Kitchen,Air Fryer,815.36,1037.19,271,BrandA
+PROD0018,Pressure Cooker,Home & Kitchen,Pressure Cooker,4442.26,7620.56,243,BrandC
+PROD0019,Bed Sheet Set,Home & Kitchen,Bed Sheet Set,1367.25,1695.48,426,BrandA
+PROD0020,Pillow Covers,Home & Kitchen,Pillow Covers,4190.12,6235.62,356,BrandA
+PROD0021,Water Bottle,Home & Kitchen,Water Bottle,555.47,1003.49,33,
+PROD0022,Lunch Box,Home & Kitchen,Lunch Box,763.77,1311.97,178,BrandD
+PROD0023,Data Engineering,Books,Data Engineering,670.12,947.98,385,BrandC
+PROD0024,Python Cookbook,Books,Python Cookbook,168.33,255.97,243,BrandD
+PROD0025,SQL Mastery,Books,SQL Mastery,497.8,787.82,225,BrandB
+PROD0026,Fiction Novel,Books,Fiction Novel,122.96,216.03,40,BrandB
+PROD0027,Self-Help Guide,Books,Self-Help Guide,116.89,225.48,257,BrandD
+PROD0028,Yoga Mat,Sports,Yoga Mat,715.75,1076.35,193,BrandB
+PROD0029,Dumbbells,Sports,Dumbbells,1741.87,2770.44,464,BrandA
+PROD0030,Cricket Bat,Sports,Cricket Bat,314.83,542.76,16,BrandE
+PROD0031,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0032,Cycling Gloves,Sports,Cycling Gloves,1864.34,3263.7,326,BrandB
+PROD0033,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0034,Data Engineering,Books,Data Engineering,670.12,947.98,385,BrandC
+PROD0035,SQL Mastery,Books,SQL Mastery,497.8,787.82,225,BrandB
+PROD0036,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0037,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0038,Smart Watch,Electronics,Smart Watch,1560.92,2153.22,77,BrandA
+PROD0039,Smartphone,Electronics,Smartphone,17049.67,24426.42,382,BrandE
+PROD0040,Kurta,Clothing,Kurta,2178.25,2852.92,435,BrandE
+PROD0041,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0042,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0043,Cycling Gloves,Sports,Cycling Gloves,1864.34,3263.7,326,BrandB
+PROD0044,Kurta,Clothing,Kurta,2178.25,2852.92,435,BrandE
+PROD0045,Tablet,Electronics,Tablet,33227.33,44364.73,197,BrandA
+PROD0046,Cycling Gloves,Sports,Cycling Gloves,1864.34,3263.7,326,BrandB
+PROD0047,Water Bottle,Home & Kitchen,Water Bottle,555.47,1003.49,33,
+PROD0048,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0049,Lunch Box,Home & Kitchen,Lunch Box,763.77,1311.97,178,BrandD
+PROD0050,Pressure Cooker,Home & Kitchen,Pressure Cooker,4442.26,7620.56,243,BrandC
+PROD0051,Smart Watch,Electronics,Smart Watch,1560.92,2153.22,77,BrandA
+PROD0052,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0053,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0054,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0055,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0056,SQL Mastery,Books,SQL Mastery,497.8,787.82,225,BrandB
+PROD0057,Fiction Novel,Books,Fiction Novel,122.96,216.03,40,BrandB
+PROD0058,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0059,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0060,Bluetooth Speaker,Electronics,Bluetooth Speaker,21322.6,36509.77,404,BrandA
+PROD0061,Cricket Bat,Sports,Cricket Bat,314.83,542.76,16,BrandE
+PROD0062,Dumbbells,Sports,Dumbbells,1741.87,2770.44,464,BrandA
+PROD0063,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0064,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0065,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0066,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0067,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0068,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0069,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0070,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0071,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0072,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0073,Sneakers,Clothing,Sneakers,1348.47,2060.2,92,BrandD
+PROD0074,Badminton Racket,Sports,Badminton Racket,2708.94,4500.41,299,BrandC
+PROD0075,Sandals,Clothing,Sandals,3199.01,5600.07,256,BrandA
+PROD0076,Tablet,Electronics,Tablet,33227.33,44364.73,197,BrandA
+PROD0077,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0078,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0079,Smartphone,Electronics,Smartphone,17049.67,24426.42,382,BrandE
+PROD0080,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0081,Jeans,Clothing,Jeans,1158.18,2002.88,349,BrandE
+PROD0082,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0083,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0084,Smartphone,Electronics,Smartphone,17049.67,24426.42,382,BrandE
+PROD0085,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0086,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0087,Self-Help Guide,Books,Self-Help Guide,116.89,225.48,257,BrandD
+PROD0088,Smartphone,Electronics,Smartphone,17049.67,24426.42,382,BrandE
+PROD0089,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0090,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0091,Kurta,Clothing,Kurta,2178.25,2852.92,435,BrandE
+PROD0092,Water Bottle,Home & Kitchen,Water Bottle,555.47,1003.49,33,
+PROD0093,Power Bank,Electronics,Power Bank,33462.17,41438.49,65,BrandA
+PROD0094,Dumbbells,Sports,Dumbbells,1741.87,2770.44,464,BrandA
+PROD0095,Formal Shirt,Clothing,Formal Shirt,192.21,244.34,66,BrandD
+PROD0096,Cycling Gloves,Sports,Cycling Gloves,1864.34,3263.7,326,BrandB
+PROD0097,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0098,Saree,Clothing,Saree,2557.22,3309.52,68,BrandD
+PROD0099,Headphones,Electronics,Headphones,20437.85,27606.24,495,BrandD
+PROD0100,Cricket Bat,Sports,Cricket Bat,314.83,542.76,16,BrandE

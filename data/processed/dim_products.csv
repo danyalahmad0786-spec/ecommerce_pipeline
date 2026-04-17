@@ -1,0 +1,101 @@
+product_id,product_name,category,sub_category,brand,cost_price,sell_price,margin_pct,price_tier,stock
+PROD0001,Smartphone,Electronics,Smartphone,BrandE,17049.67,24426.42,30.2,Luxury,382
+PROD0002,Laptop,Electronics,Laptop,BrandD,19249.28,36773.42,47.65,Luxury,78
+PROD0003,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0004,Smart Watch,Electronics,Smart Watch,BrandA,1560.92,2153.22,27.51,Mid-Range,77
+PROD0005,Tablet,Electronics,Tablet,BrandA,33227.33,44364.73,25.1,Luxury,197
+PROD0006,Bluetooth Speaker,Electronics,Bluetooth Speaker,BrandA,21322.6,36509.77,41.6,Luxury,404
+PROD0007,Power Bank,Electronics,Power Bank,BrandA,33462.17,41438.49,19.25,Luxury,65
+PROD0008,Webcam,Electronics,Webcam,BrandE,3176.54,4106.1,22.64,Premium,237
+PROD0009,T-Shirt,Clothing,T-Shirt,BrandA,996.12,1754.66,43.23,Mid-Range,115
+PROD0010,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0011,Kurta,Clothing,Kurta,BrandE,2178.25,2852.92,23.65,Mid-Range,435
+PROD0012,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0013,Jacket,Clothing,Jacket,BrandB,814.93,1108.14,26.46,Mid-Range,144
+PROD0014,Sneakers,Clothing,Sneakers,BrandD,1348.47,2060.2,34.55,Mid-Range,92
+PROD0015,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0016,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0017,Air Fryer,Home & Kitchen,Air Fryer,BrandA,815.36,1037.19,21.39,Mid-Range,271
+PROD0018,Pressure Cooker,Home & Kitchen,Pressure Cooker,BrandC,4442.26,7620.56,41.71,Premium,243
+PROD0019,Bed Sheet Set,Home & Kitchen,Bed Sheet Set,BrandA,1367.25,1695.48,19.36,Mid-Range,426
+PROD0020,Pillow Covers,Home & Kitchen,Pillow Covers,BrandA,4190.12,6235.62,32.8,Premium,356
+PROD0021,Water Bottle,Home & Kitchen,Water Bottle,Unknown,555.47,1003.49,44.65,Mid-Range,33
+PROD0022,Lunch Box,Home & Kitchen,Lunch Box,BrandD,763.77,1311.97,41.78,Mid-Range,178
+PROD0023,Data Engineering,Books,Data Engineering,BrandC,670.12,947.98,29.31,Mid-Range,385
+PROD0024,Python Cookbook,Books,Python Cookbook,BrandD,168.33,255.97,34.24,Budget,243
+PROD0025,SQL Mastery,Books,SQL Mastery,BrandB,497.8,787.82,36.81,Mid-Range,225
+PROD0026,Fiction Novel,Books,Fiction Novel,BrandB,122.96,216.03,43.08,Budget,40
+PROD0027,Self-Help Guide,Books,Self-Help Guide,BrandD,116.89,225.48,48.16,Budget,257
+PROD0028,Yoga Mat,Sports,Yoga Mat,BrandB,715.75,1076.35,33.5,Mid-Range,193
+PROD0029,Dumbbells,Sports,Dumbbells,BrandA,1741.87,2770.44,37.13,Mid-Range,464
+PROD0030,Cricket Bat,Sports,Cricket Bat,BrandE,314.83,542.76,41.99,Mid-Range,16
+PROD0031,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0032,Cycling Gloves,Sports,Cycling Gloves,BrandB,1864.34,3263.7,42.88,Premium,326
+PROD0033,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0034,Data Engineering,Books,Data Engineering,BrandC,670.12,947.98,29.31,Mid-Range,385
+PROD0035,SQL Mastery,Books,SQL Mastery,BrandB,497.8,787.82,36.81,Mid-Range,225
+PROD0036,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0037,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0038,Smart Watch,Electronics,Smart Watch,BrandA,1560.92,2153.22,27.51,Mid-Range,77
+PROD0039,Smartphone,Electronics,Smartphone,BrandE,17049.67,24426.42,30.2,Luxury,382
+PROD0040,Kurta,Clothing,Kurta,BrandE,2178.25,2852.92,23.65,Mid-Range,435
+PROD0041,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0042,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0043,Cycling Gloves,Sports,Cycling Gloves,BrandB,1864.34,3263.7,42.88,Premium,326
+PROD0044,Kurta,Clothing,Kurta,BrandE,2178.25,2852.92,23.65,Mid-Range,435
+PROD0045,Tablet,Electronics,Tablet,BrandA,33227.33,44364.73,25.1,Luxury,197
+PROD0046,Cycling Gloves,Sports,Cycling Gloves,BrandB,1864.34,3263.7,42.88,Premium,326
+PROD0047,Water Bottle,Home & Kitchen,Water Bottle,Unknown,555.47,1003.49,44.65,Mid-Range,33
+PROD0048,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0049,Lunch Box,Home & Kitchen,Lunch Box,BrandD,763.77,1311.97,41.78,Mid-Range,178
+PROD0050,Pressure Cooker,Home & Kitchen,Pressure Cooker,BrandC,4442.26,7620.56,41.71,Premium,243
+PROD0051,Smart Watch,Electronics,Smart Watch,BrandA,1560.92,2153.22,27.51,Mid-Range,77
+PROD0052,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0053,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0054,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0055,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0056,SQL Mastery,Books,SQL Mastery,BrandB,497.8,787.82,36.81,Mid-Range,225
+PROD0057,Fiction Novel,Books,Fiction Novel,BrandB,122.96,216.03,43.08,Budget,40
+PROD0058,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0059,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0060,Bluetooth Speaker,Electronics,Bluetooth Speaker,BrandA,21322.6,36509.77,41.6,Luxury,404
+PROD0061,Cricket Bat,Sports,Cricket Bat,BrandE,314.83,542.76,41.99,Mid-Range,16
+PROD0062,Dumbbells,Sports,Dumbbells,BrandA,1741.87,2770.44,37.13,Mid-Range,464
+PROD0063,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0064,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0065,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0066,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0067,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0068,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0069,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0070,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0071,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0072,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0073,Sneakers,Clothing,Sneakers,BrandD,1348.47,2060.2,34.55,Mid-Range,92
+PROD0074,Badminton Racket,Sports,Badminton Racket,BrandC,2708.94,4500.41,39.81,Premium,299
+PROD0075,Sandals,Clothing,Sandals,BrandA,3199.01,5600.07,42.88,Premium,256
+PROD0076,Tablet,Electronics,Tablet,BrandA,33227.33,44364.73,25.1,Luxury,197
+PROD0077,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0078,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0079,Smartphone,Electronics,Smartphone,BrandE,17049.67,24426.42,30.2,Luxury,382
+PROD0080,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0081,Jeans,Clothing,Jeans,BrandE,1158.18,2002.88,42.17,Mid-Range,349
+PROD0082,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0083,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0084,Smartphone,Electronics,Smartphone,BrandE,17049.67,24426.42,30.2,Luxury,382
+PROD0085,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0086,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0087,Self-Help Guide,Books,Self-Help Guide,BrandD,116.89,225.48,48.16,Budget,257
+PROD0088,Smartphone,Electronics,Smartphone,BrandE,17049.67,24426.42,30.2,Luxury,382
+PROD0089,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0090,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0091,Kurta,Clothing,Kurta,BrandE,2178.25,2852.92,23.65,Mid-Range,435
+PROD0092,Water Bottle,Home & Kitchen,Water Bottle,Unknown,555.47,1003.49,44.65,Mid-Range,33
+PROD0093,Power Bank,Electronics,Power Bank,BrandA,33462.17,41438.49,19.25,Luxury,65
+PROD0094,Dumbbells,Sports,Dumbbells,BrandA,1741.87,2770.44,37.13,Mid-Range,464
+PROD0095,Formal Shirt,Clothing,Formal Shirt,BrandD,192.21,244.34,21.34,Budget,66
+PROD0096,Cycling Gloves,Sports,Cycling Gloves,BrandB,1864.34,3263.7,42.88,Premium,326
+PROD0097,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0098,Saree,Clothing,Saree,BrandD,2557.22,3309.52,22.73,Premium,68
+PROD0099,Headphones,Electronics,Headphones,BrandD,20437.85,27606.24,25.97,Luxury,495
+PROD0100,Cricket Bat,Sports,Cricket Bat,BrandE,314.83,542.76,41.99,Mid-Range,16
